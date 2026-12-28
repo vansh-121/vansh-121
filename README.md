@@ -1,5 +1,5 @@
 <img 
-  src="https://github.com/user-attachments/assets/3500bc13-30c4-4dd8-ac3a-b9d8d17bbec5"
+  src="https://github.com/user-attachments/assets/d673f194-ab80-4a15-9e02-59e2a46c3c41"/>"
   alt="GitHub Banner"
   width="1584"
   height="396"
