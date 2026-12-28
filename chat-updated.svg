@@ -295,7 +295,7 @@
   <!-- From Columbus... -->
   <g transform="translate(10, 48)" class="msg-2">
     <rect width="420" height="66.1302" rx="18.0355" class="bubble" />
-    <text x="15" y="27"> App Developer @ 2Cents Capital </text>
+    <text x="15" y="27"> Founder and App Developer at Vanshora Labs </text>
     <text x="15" y="50"> Ex-SDE at Annam.ai, IIT Ropar</text>
   </g>
 
@@ -344,7 +344,7 @@
   <!-- State Gold Medalist -->
   <g transform="translate(10, 168)" class="msg-4">
     <rect width="440" height="42.1302" rx="18.0355" class="bubble" />
-    <text x="15" y="27">2× Gold Medalist 🥇 (Regionals ’26, State ’24)</text>    
+    <text x="15" y="27">3× Gold Medalist 🥇 in Mobile App Development </text>    
   </g> 
 
   <!-- typing 5 -->
