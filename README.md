@@ -18,7 +18,8 @@
 
 ## 🚀 About Me
 
-• Application Developer at 2Cents Capital <br>
+• Founder at Vanshora Labs <br>
+• Former Application Developer at 2Cents Capital <br>
 • Former SDE Intern at Annam.ai, IIT Ropar  <br>
 • Medallion for Excellence🏅 @IndiaSkills ’26 Nationals <br>
 • 2× Gold Medalist (Regionals ’26, State ’24) - Mobile App Dev <br>
